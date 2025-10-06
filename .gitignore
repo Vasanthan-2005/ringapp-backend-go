@@ -1,0 +1,36 @@
+# Compiled binaries
+auth-service
+*.out
+*.exe
+
+# Build artifacts
+/build/
+/dist/
+
+# OS-specific files
+.DS_Store
+Thumbs.db
+
+# Editor/IDE files
+.idea/
+.vscode/
+*.swp
+
+# Environment variables and secrets
+.env
+.env.*
+
+# Log files
+*.log
+
+# Dependency vendoring (if you’re not committing it)
+vendor/
+
+# Test & coverage outputs
+*.test
+coverage.out
+
+# SQLite or local DB files (optional)
+*.db
+*.sqlite
+*.sql
